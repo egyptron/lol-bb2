@@ -1,7 +1,7 @@
 #include <windows.h>
 
+#include <cstring>
 #include <iostream>
-#include <string>
 
 static const char* archToString(WORD arch) {
     switch (arch) {
